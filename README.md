@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./readme-images/project-logo.png" alt="Tourly Logo" width="200" />
-
 <br/>
 
 <h1 align="center">Tourly 🛬 Travel Agency Website 🌍</h1>
@@ -72,6 +70,6 @@ HTML5 • CSS3 • JavaScript • Ionicons
 
 <div align="center">
 
-Designed and Developed with 🧠 by **Muhammad Tanveer Abbas** 🌟
+Designed and Developed with 🧠 by **Rupesh Kumar** 🌟
 
 </div>
